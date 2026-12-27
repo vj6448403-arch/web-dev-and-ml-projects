@@ -32,13 +32,13 @@ Each project folder includes its own README with specific run instructions.
 Related standalone ML repos:
 - [RAG Document Q&A](https://github.com/vj6448403-arch/rag-document-qa)
 - [Email Phishing Detection](https://github.com/vj6448403-arch/Email-Phishing-using-NLP)
-- [Fake News Detection (BERT)](https://github.com/vj6448403-arch/fake-email-detection)
+- [Fake News Detection (BERT)](https://github.com/vj6448403-arch/fake-news-detection-bert)
 
 ## Getting started
 
 ```bash
-git clone https://github.com/vj6448403-arch/TODO-list-.git
-cd TODO-list-/projects/<project-name>
+git clone https://github.com/vj6448403-arch/web-dev-and-ml-projects.git
+cd web-dev-and-ml-projects/projects/<project-name>
 npm install && npm run dev   # for React and Node.js projects
 ```
 
